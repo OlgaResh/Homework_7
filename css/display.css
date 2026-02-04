@@ -1,0 +1,35 @@
+body {
+  font-family: Arial;
+  padding: 20px;
+}
+
+.menu {
+  background: black;
+  padding: 10px;
+}
+
+.menu a {
+  color: white;
+  margin-right: 10px;
+}
+
+.flex {
+  display: flex;
+  margin: 20px 0;
+}
+
+.item {
+  width: 80px;
+  height: 80px;
+  background: orange;
+  margin-right: 10px;
+  text-align: center;
+  line-height: 80px;
+}
+
+.box {
+  width: 200px;
+  padding: 20px;
+  border: 2px solid red;
+  box-sizing: border-box;
+}
